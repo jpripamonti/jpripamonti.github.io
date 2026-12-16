@@ -24,6 +24,7 @@ description: "Papers by Juan Pablo Ripamonti on transparency, trust in governmen
         <p class="publication-authors">{{ paper.authors }}</p>
         <p class="publication-venue">
           <span>{{ paper.venue }}{% if paper.year %}, {{ paper.year }}{% endif %}</span>
+          {% if paper.forthcoming %}<span class="publication-status">Forthcoming</span>{% endif %}
           {% if paper.open_access %}<span class="publication-status">Open access</span>{% endif %}
         </p>
         {% if paper.award %}
