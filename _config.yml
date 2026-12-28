@@ -9,6 +9,7 @@ description: "Homepage for Juan Pablo Ripamonti, researcher in public policy, tr
 highlighter: rouge
 
 exclude:
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - LICENSE
