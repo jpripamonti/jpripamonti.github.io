@@ -23,13 +23,13 @@ items:
       - label: "Repository"
         url: "https://github.com/jpripamonti/dual_audio"
 
-  - title: "Ludus Scaccorum"
+  - title: "Black Pawn"
     description: "A chess game that trains you on real mistakes. You give it a Lichess or Chess.com username, and it serves positions from that player's recent games where the move played lost the most, scoring your answer against Stockfish, which runs in the browser. One player alone, or two taking turns on the same device."
     links:
       - label: "Repository"
-        url: "https://github.com/jpripamonti/ludus_scaccorum"
+        url: "https://github.com/jpripamonti/black-pawn"
       - label: "Play Game"
-        url: "https://jpripamonti.github.io/ludus_scaccorum/"
+        url: "https://jpripamonti.github.io/black-pawn/"
 
   - title: "EURAXESS Improved Search"
     description: "A search engine for the job listings of EURAXESS, the European Union's research jobs portal. It crawls the postings into a local database and searches them by meaning as well as by keyword, so it finds jobs that describe the same work in different words. Everything runs on your own machine."
